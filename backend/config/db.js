@@ -1,4 +1,8 @@
 const mongoose = require("mongoose");
+const dns = require("dns");
+
+// Use public DNS servers to avoid Windows/local DNS SRV lookup refusals (querySrv ECONNREFUSED)
+dns.setServers(["8.8.8.8", "1.1.1.1"]);
 
 const connectDB = async () => {
   try {
