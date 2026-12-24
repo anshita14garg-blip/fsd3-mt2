@@ -50,3 +50,7 @@ MongoDB Atlas
 - PUT /api/complaints/:id
 - DELETE /api/complaints/:id
 - GET /api/dashboard
+
+## Render Deployed
+
+https://campus-complaint-backend-at2e.onrender.com
