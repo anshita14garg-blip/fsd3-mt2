@@ -53,4 +53,6 @@ MongoDB Atlas
 
 ## Render Deployed
 
-https://campus-complaint-backend-at2e.onrender.com
+Backend - https://campus-complaint-backend-at2e.onrender.com
+frontend - https://campus-complaintfrontend.onrender.com
+
